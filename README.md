@@ -69,14 +69,14 @@ node build.mjs
 
 საიტი ცოცხალია: **https://rezogvelesiani.github.io/ketea-shop/**
 
-GitHub Pages ემსახურება **`gh-pages`** ბრენჩს, კოდი კი `main`-ზეა. ამიტომ ცვლილების
-შემდეგ ორივეში უნდა აიტვირთოს — ამას აკეთებს ერთი ბრძანება:
+GitHub Pages ემსახურება **`main`** ბრენჩს, საქაღალდე `/ (root)`.
+ცვლილების გამოსაქვეყნებლად:
 
 ```bash
 npm run deploy
 ```
 
-(იგივეა, რაც: `node build.mjs` → commit → push `main` → push `gh-pages`.)
+(იგივეა, რაც: `node build.mjs` → commit → push `main`. საიტი 1–2 წუთში განახლდება.)
 
 ფაილები სტატიკურია — მუშაობს GitHub Pages-ზე, Netlify-ზე ან ნებისმიერ ჰოსტინგზე.
 ამჟამად: `https://rezogvelesiani.github.io/ketea-shop/`

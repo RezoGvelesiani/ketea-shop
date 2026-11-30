@@ -7,7 +7,7 @@
   "scripts": {
     "build": "node build.mjs",
     "render": "node tools/render.mjs && node tools/render-hero.mjs",
-    "deploy": "node build.mjs && git add -A && git commit -m \"Update site\" && git push origin main && git push origin main:gh-pages"
+    "deploy": "node build.mjs && git add -A && git commit -m \"Update site\" && git push origin main"
   },
   "homepage": "https://rezogvelesiani.github.io/ketea-shop/"
 }
