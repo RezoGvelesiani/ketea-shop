@@ -1,6 +1,6 @@
 import { site } from '../data/site.mjs';
 import { products, categories } from '../data/products.mjs';
-import { values, steps, ingredients, faq, posts, testimonials } from '../data/content.mjs';
+import { values, steps, ingredients, faq, posts } from '../data/content.mjs';
 import { layout, productCard, priceHtml, esc, icons, up } from './ui.mjs';
 
 const featured = products.filter(p => p.featured);
@@ -92,10 +92,8 @@ export function home() {
 
 <section class="section">
   <div class="wrap">
-    ${secHead('შეფასებები', 'რას ამბობენ მომხმარებლები')}
-    <div class="grid grid-3">
-      ${testimonials.map(t => `<div class="quote"><div class="stars">★★★★★</div><p>${esc(t.text)}</p><b>${esc(t.author)}</b></div>`).join('')}
-    </div>
+    ${secHead('შეფასებები', 'ნამდვილი შეფასებები — ჩვენს ფეისბუქ ჯგუფში', 'მომხმარებლების გამოცდილება, კითხვები და პასუხები ჯგუფში ღიად ჩანს.')}
+    <p class="center"><a class="btn btn--primary" href="${site.facebook}" target="_blank" rel="noopener">ჯგუფის ნახვა</a></p>
   </div>
 </section>
 
